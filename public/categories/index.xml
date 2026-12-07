@@ -10,13 +10,20 @@
 		
 		
 		
-			<lastBuildDate>Mon, 09 Nov 2026 00:00:00 +0100</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://starstartlliu-design.github.io/myblog/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>M2 Transversal Project</title>
+				<link>https://starstartlliu-design.github.io/myblog/categories/m2-transversal-project/</link>
+				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://starstartlliu-design.github.io/myblog/categories/m2-transversal-project/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Human-Computer Interaction</title>
 				<link>https://starstartlliu-design.github.io/myblog/categories/human-computer-interaction/</link>
-				<pubDate>Mon, 09 Nov 2026 00:00:00 +0100</pubDate>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>https://starstartlliu-design.github.io/myblog/categories/human-computer-interaction/</guid>
 				<description></description>
 			</item>

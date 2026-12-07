@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>AR on Lu&#39;s Blog</title>
+		<link>https://starstartlliu-design.github.io/myblog/tags/ar/</link>
+		<description>Recent content in AR on Lu&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://starstartlliu-design.github.io/myblog/tags/ar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AR Glasses — Reference Prototype Development and Validation</title>
+				<link>https://starstartlliu-design.github.io/myblog/posts/ar-glasses-reference-prototype/</link>
+				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://starstartlliu-design.github.io/myblog/posts/ar-glasses-reference-prototype/</guid>
+				<description>&lt;h2 id=&#34;project-overview&#34;&gt;&#xD;&#xA;  Project Overview&#xD;&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#project-overview&#34;&gt;&#xD;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xD;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;My master’s project explores near-eye display optics and how an optical design can inform a virtual glasses prototype. I am responsible for optical system design, mechanical geometry, optomechanical integration, and first-person optical simulation. My partner is responsible for avatar reconstruction with 3D Gaussian Splatting, third-person try-on, and interactive visualization.&lt;/p&gt;&#xA;&lt;p&gt;I prepared &lt;strong&gt;V0.1&lt;/strong&gt;, a replaceable Reference Prototype, so that try-on work can proceed in parallel with optical research. &lt;strong&gt;V1.0&lt;/strong&gt;, the Optically Driven Prototype, will use the optical design to determine which mechanical regions need updating.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

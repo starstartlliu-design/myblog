@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>
+  AR Glasses — Reference Prototype Development and Validation · Lu&#39;s Blog
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Lu">
+<meta name="description" content="A locally validated reference prototype for virtual try-on, and the next steps toward near-eye optical design.">
+<meta name="keywords" content="">
+
+
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="AR Glasses — Reference Prototype Development and Validation">
+	<meta name="twitter:description" content="A locally validated reference prototype for virtual try-on, and the next steps toward near-eye optical design.">
+
+<meta property="og:url" content="https://starstartlliu-design.github.io/myblog/posts/ar-glasses-reference-prototype/">
+	<meta property="og:site_name" content="Lu&#39;s Blog">
+	<meta property="og:title" content="AR Glasses — Reference Prototype Development and Validation">
+	<meta property="og:description" content="A locally validated reference prototype for virtual try-on, and the next steps toward near-eye optical design.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-07T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-12-07T00:00:00+00:00">
+		<meta property="article:tag" content="AR">
+		<meta property="article:tag" content="Optics">
+		<meta property="article:tag" content="Blender">
+		<meta property="article:tag" content="Gaussian Splatting">
+
+
+
+
+<link rel="canonical" href="https://starstartlliu-design.github.io/myblog/posts/ar-glasses-reference-prototype/">
+
+
+<link rel="preload" href="/myblog/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/myblog/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/myblog/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+ 
+  
+    
+    <link rel="stylesheet" href="/myblog/css/homework.min.f5308cd878e0b0cbeab0074707035f1405774f988320f41eada412b8735bb544.css" integrity="sha256-9TCM2HjgsMvqsAdHBwNfFAV3T5iDIPQeraQSuHNbtUQ=" crossorigin="anonymous" media="screen" />
+  
+
+  
+    
+    <link rel="stylesheet" href="/myblog/css/hci-lab3.min.01a9feed87b60529f3e0b1fe61dd34a03c909d25e4f07d2aa6c06ab4cafc56fe.css" integrity="sha256-Aan&#43;7Ye2BSnz4LH&#43;Yd00oDyQnSXk8H0qpsBqtMr8Vv4=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="https://starstartlliu-design.github.io/myblog/">
+      Lu&#39;s Blog
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/posts/">Posts</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/courses/hci/">HCI</a>
+            </li>
+          
+        
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">
+            <a class="title-link" href="https://starstartlliu-design.github.io/myblog/posts/ar-glasses-reference-prototype/">
+              AR Glasses — Reference Prototype Development and Validation
+            </a>
+          </h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fa-solid fa-calendar" aria-hidden="true"></i>
+              <time datetime="2026-12-07T00:00:00Z">
+                December 7, 2026
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              4-minute read
+            </span>
+          </div>
+          
+          <div class="categories">
+  <i class="fa-solid fa-folder" aria-hidden="true"></i>
+    <a href="/myblog/categories/m2-transversal-project/">M2 Transversal Project</a></div>
+
+          <div class="tags">
+  <i class="fa-solid fa-tag" aria-hidden="true"></i>
+    <span class="tag">
+      <a href="/myblog/tags/ar/">AR</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/myblog/tags/optics/">Optics</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/myblog/tags/blender/">Blender</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/myblog/tags/gaussian-splatting/">Gaussian Splatting</a>
+    </span></div>
+
+        </div>
+      </header>
+
+      
+<details class="entry__toc toc" >
+	<summary class="toc__title">Table of Contents</summary>
+	<nav id="TableOfContents">
+  <ul>
+    <li><a href="#project-overview">Project Overview</a></li>
+    <li><a href="#reference-design-and-engineering-decisions">Reference Design and Engineering Decisions</a></li>
+    <li><a href="#geometry-processing-and-component-reconstruction">Geometry Processing and Component Reconstruction</a></li>
+    <li><a href="#registration-and-replaceable-asset-interface">Registration and Replaceable Asset Interface</a></li>
+    <li><a href="#technical-validation">Technical Validation</a></li>
+    <li><a href="#final-v01-prototype">Final V0.1 Prototype</a></li>
+    <li><a href="#next-steps-and-research-plan">Next Steps and Research Plan</a></li>
+  </ul>
+</nav>
+</details>
+
+
+      <div class="post-content">
+        
+        <h2 id="project-overview">
+  Project Overview
+  <a class="heading-link" href="#project-overview">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>My master’s project explores near-eye display optics and how an optical design can inform a virtual glasses prototype. I am responsible for optical system design, mechanical geometry, optomechanical integration, and first-person optical simulation. My partner is responsible for avatar reconstruction with 3D Gaussian Splatting, third-person try-on, and interactive visualization.</p>
+<p>I prepared <strong>V0.1</strong>, a replaceable Reference Prototype, so that try-on work can proceed in parallel with optical research. <strong>V1.0</strong>, the Optically Driven Prototype, will use the optical design to determine which mechanical regions need updating.</p>
+<h2 id="reference-design-and-engineering-decisions">
+  Reference Design and Engineering Decisions
+  <a class="heading-link" href="#reference-design-and-engineering-decisions">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>I selected Giraut&rsquo;s existing eyewear assembly because its front frame, bridge and open temple pose provide a coherent mechanical starting point. Preserving that geometry reduces redesign while the optical architecture is still open. I considered alternative exteriors, then chose to keep the reference silhouette and defer local reconstruction until it serves an optical requirement. The adapted eyewear geometry is credited to Giraut under the upstream MIT notice. <a href="https://github.com/Giraut/3D-printed_eyeglasses"  class="external-link" target="_blank" rel="noopener">Giraut&rsquo;s 3D-printed eyeglasses</a></p>
+<p><img src="/myblog/images/ar-glasses-reference-prototype/01-original-and-reused.png" alt="Giraut&rsquo;s original geometry and the adapted reference prototype"></p>
+<p><em>Figure 1. Actual result. The source eyewear geometry and the adapted prototype shown from the same camera.</em></p>
+<h2 id="geometry-processing-and-component-reconstruction">
+  Geometry Processing and Component Reconstruction
+  <a class="heading-link" href="#geometry-processing-and-component-reconstruction">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>The original front frame and integrated bridge retain 13,236 polygons. Mesh simplification reduced each temple from 614,290 to 15,356 polygons, approximately 97.50%. The complete editable model contains 44,272 source polygons. The largest sampled source-to-simplified temple deviation was 0.01174 mm. That sample is not a full-surface error bound, and polygon count alone cannot predict rendering speed. The saved CAD boundary representation (B-rep) retains trimmed surfaces and topology for geometric reference. The mesh preserves the observed open pose for rendering and exchange.</p>
+<p>Each lens opening was sampled in 160 radial directions at each of five depths. I used the smallest valid radius in each direction, inset the reconstructed contour by 0.15 mm, and extruded it to make a separate 1.30 mm display lens. The lenses have no optical prescription.</p>
+<p><img src="/myblog/images/ar-glasses-reference-prototype/02-components.png" alt="Exploded front frame, arms, and lens placeholders"></p>
+<p><em>Figure 2. Actual result. Exploded view of five independent meshes, including the two reconstructed lens placeholders.</em></p>
+<h2 id="registration-and-replaceable-asset-interface">
+  Registration and Replaceable Asset Interface
+  <a class="heading-link" href="#registration-and-replaceable-asset-interface">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>The bridge datum defines <code>Glasses_Root</code>. Project axes are X wearer right, Y forward, and Z up. Nine fitting landmarks accompany the five meshes. Engineering coordinates are in millimeters, while exchange geometry uses meters. GLB maps (X, Y, Z) to (X, Z, −Y). OBJ preserves the project axes and uses a separate landmark file.</p>
+<p>The proposed integration uses a fixed glasses-to-head transform combined with the tracked head pose at each frame. Keeping glasses separate from the reconstructed head supports replacement without rebuilding the avatar. Changes to scale, contact points, or the occlusion silhouette can still require local refitting.</p>
+<p><img src="/myblog/images/ar-glasses-reference-prototype/03-registration.png" alt="Bridge, hinge, ear, eye, and lens-center landmarks"></p>
+<p><em>Figure 3. Actual result. Fitting landmarks on the reference assembly. Eye points are provisional.</em></p>
+<h2 id="technical-validation">
+  Technical Validation
+  <a class="heading-link" href="#technical-validation">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<table>
+	<thead>
+			<tr>
+					<th>Check</th>
+					<th>Local result</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Geometry consistency</td>
+					<td>Frozen geometry and pose matched the reference. Frame width was 116.448 mm.</td>
+			</tr>
+			<tr>
+					<td>Mesh validity</td>
+					<td>Five closed meshes had consistent winding and no nonmanifold edges under the test.</td>
+			</tr>
+			<tr>
+					<td>Independent lenses</td>
+					<td>Each opening was about 40.906 × 38.970 mm. Neither 1.30 mm placeholder showed detected surface intersections with the frame.</td>
+			</tr>
+			<tr>
+					<td>Opening centers and eyes</td>
+					<td>Opening center spacing was 65.333 mm. The independent 64 mm reference IPD remains provisional.</td>
+			</tr>
+			<tr>
+					<td>GLB and OBJ exchange</td>
+					<td>Both reopened locally. The maximum measured point difference was 0.000846 mm.</td>
+			</tr>
+			<tr>
+					<td>A/B replacement and NoLens</td>
+					<td>Shared parts and references showed 0 mm GLB drift at measurement precision under the same rigid transform.</td>
+			</tr>
+	</tbody>
+</table>
+<p><img src="/myblog/images/ar-glasses-reference-prototype/04-replacement.png" alt="Local A/B replacement test with an added test block"></p>
+<p><em>Figure 4. Actual result. Model B adds a temporary interface-test block. The release excludes this block.</em></p>
+<h2 id="final-v01-prototype">
+  Final V0.1 Prototype
+  <a class="heading-link" href="#final-v01-prototype">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>The approved finish pairs a Gunmetal Gray frame with Clear Neutral placeholder lenses. The 16-file, 5,088,535-byte handoff archive contains GLB, OBJ + MTL, editable BLEND, a NoLens GLB, interface JSON, English import instructions, and source and license information. Local validation and packaging are complete. Partner import, transparency, and fit are pending. The archive is named <code>AR_Glasses_V001_Delivery.zip</code>.</p>
+<p><img src="/myblog/images/ar-glasses-reference-prototype/05-final-prototype.png" alt="Finished reference prototype in gunmetal gray"></p>
+<p><em>Figure 5. Actual result. Final V0.1 render with the approved frame and lens materials. Appearance does not quantify optical transmission.</em></p>
+<h2 id="next-steps-and-research-plan">
+  Next Steps and Research Plan
+  <a class="heading-link" href="#next-steps-and-research-plan">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>During <strong>December 7–13, 2026</strong>, I will review near-eye displays, combiners, field of view, eye relief, exit pupil, eyebox, and clear aperture. The literature topics are confocal dual-ellipsoidal combiners, diffractive waveguides, and angular-resolution limits in AR waveguides. I will compare optical principles, ray paths, performance potential, OpticStudio feasibility, mechanical complexity, and available time and resources before selecting an architecture.</p>
+<p>I will define initial evaluation criteria for those geometric quantities, image quality, and optical efficiency. I will verify the OpticStudio license and usable modeling modes. If the prerequisites are met, I will attempt a first ray trace. My partner can separately check GLB import, scale, registration, and lens transparency.</p>
+<p><img src="/myblog/images/ar-glasses-reference-prototype/06-research-roadmap.png" alt="Research roadmap from optical foundations to final integration"></p>
+<p><em>Figure 6. Planned work. Optical modeling and optimization precede V1.0 integration, first-person simulation, and final integration.</em></p>
+
+      </div>
+
+
+      <footer>
+        
+
+
+
+
+        
+        
+        
+        
+        
+        
+        
+      </footer>
+    </article>
+
+    
+  </section>
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2026
+     Lu 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/myblog/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js" integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+
+</html>
