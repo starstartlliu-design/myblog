@@ -10,14 +10,21 @@
 		
 		
 		
-			<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://starstartlliu-design.github.io/myblog/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>AR</title>
 				<link>https://starstartlliu-design.github.io/myblog/tags/ar/</link>
-				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://starstartlliu-design.github.io/myblog/tags/ar/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Optics</title>
+				<link>https://starstartlliu-design.github.io/myblog/tags/optics/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://starstartlliu-design.github.io/myblog/tags/optics/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -32,13 +39,6 @@
 				<link>https://starstartlliu-design.github.io/myblog/tags/gaussian-splatting/</link>
 				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 				<guid>https://starstartlliu-design.github.io/myblog/tags/gaussian-splatting/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Optics</title>
-				<link>https://starstartlliu-design.github.io/myblog/tags/optics/</link>
-				<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://starstartlliu-design.github.io/myblog/tags/optics/</guid>
 				<description></description>
 			</item>
 			<item>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>
+  Can an AR Waveguide Resolve Every Angle the Projector Sends? · Lu&#39;s Blog
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Lu">
+<meta name="description" content="AR Glasses · Preliminary Literature Review 03
+
+  Introduction and Research Motivation
+  
+    
+    Link to heading
+  
+
+A ray diagram can show that two neighbouring pixels send light into a waveguide at slightly different angles. Can the plate carry both directions independently? For a sufficiently narrowband source, the answer depends on the optical phase accumulated as light travels between the two surfaces.
+In a 2026 preprint, Guohua Wei investigates this question using guided mode theory. The analysis gives waveguide thickness a role in angular resolution and identifies conditions under which the effect may become negligible. That second point matters for AR glasses because laser and LED projectors can have very different spectral widths.">
+<meta name="keywords" content="">
+
+
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Can an AR Waveguide Resolve Every Angle the Projector Sends?">
+	<meta name="twitter:description" content="AR Glasses · Preliminary Literature Review 03
+Introduction and Research MotivationLink to headingA ray diagram can show that two neighbouring pixels send light into a waveguide at slightly different angles. Can the plate carry both directions independently? For a sufficiently narrowband source, the answer depends on the optical phase accumulated as light travels between the two surfaces.
+In a 2026 preprint, Guohua Wei investigates this question using guided mode theory. The analysis gives waveguide thickness a role in angular resolution and identifies conditions under which the effect may become negligible. That second point matters for AR glasses because laser and LED projectors can have very different spectral widths.">
+
+<meta property="og:url" content="https://starstartlliu-design.github.io/myblog/posts/angular-resolution-limit-of-ar-waveguides/">
+	<meta property="og:site_name" content="Lu&#39;s Blog">
+	<meta property="og:title" content="Can an AR Waveguide Resolve Every Angle the Projector Sends?">
+	<meta property="og:description" content="AR Glasses · Preliminary Literature Review 03
+Introduction and Research MotivationLink to headingA ray diagram can show that two neighbouring pixels send light into a waveguide at slightly different angles. Can the plate carry both directions independently? For a sufficiently narrowband source, the answer depends on the optical phase accumulated as light travels between the two surfaces.
+In a 2026 preprint, Guohua Wei investigates this question using guided mode theory. The analysis gives waveguide thickness a role in angular resolution and identifies conditions under which the effect may become negligible. That second point matters for AR glasses because laser and LED projectors can have very different spectral widths.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-14T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-12-14T00:00:00+00:00">
+		<meta property="article:tag" content="AR">
+		<meta property="article:tag" content="Optics">
+
+
+
+
+<link rel="canonical" href="https://starstartlliu-design.github.io/myblog/posts/angular-resolution-limit-of-ar-waveguides/">
+
+
+<link rel="preload" href="/myblog/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/myblog/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/myblog/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+ 
+  
+    
+    <link rel="stylesheet" href="/myblog/css/homework.min.f5308cd878e0b0cbeab0074707035f1405774f988320f41eada412b8735bb544.css" integrity="sha256-9TCM2HjgsMvqsAdHBwNfFAV3T5iDIPQeraQSuHNbtUQ=" crossorigin="anonymous" media="screen" />
+  
+
+  
+    
+    <link rel="stylesheet" href="/myblog/css/hci-lab3.min.01a9feed87b60529f3e0b1fe61dd34a03c909d25e4f07d2aa6c06ab4cafc56fe.css" integrity="sha256-Aan&#43;7Ye2BSnz4LH&#43;Yd00oDyQnSXk8H0qpsBqtMr8Vv4=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="https://starstartlliu-design.github.io/myblog/">
+      Lu&#39;s Blog
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/posts/">Posts</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/courses/hci/">HCI</a>
+            </li>
+          
+        
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">
+            <a class="title-link" href="https://starstartlliu-design.github.io/myblog/posts/angular-resolution-limit-of-ar-waveguides/">
+              Can an AR Waveguide Resolve Every Angle the Projector Sends?
+            </a>
+          </h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fa-solid fa-calendar" aria-hidden="true"></i>
+              <time datetime="2026-12-14T00:00:00Z">
+                December 14, 2026
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              4-minute read
+            </span>
+          </div>
+          
+          <div class="categories">
+  <i class="fa-solid fa-folder" aria-hidden="true"></i>
+    <a href="/myblog/categories/m2-transversal-project/">M2 Transversal Project</a></div>
+
+          <div class="tags">
+  <i class="fa-solid fa-tag" aria-hidden="true"></i>
+    <span class="tag">
+      <a href="/myblog/tags/ar/">AR</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/myblog/tags/optics/">Optics</a>
+    </span></div>
+
+        </div>
+      </header>
+
+      
+<details class="entry__toc toc" >
+	<summary class="toc__title">Table of Contents</summary>
+	<nav id="TableOfContents">
+  <ul>
+    <li><a href="#introduction-and-research-motivation">Introduction and Research Motivation</a></li>
+    <li><a href="#optical-principles-and-system-architecture">Optical Principles and System Architecture</a></li>
+    <li><a href="#key-results">Key Results</a></li>
+    <li><a href="#advantages-and-limitations">Advantages and Limitations</a></li>
+    <li><a href="#relevance-to-our-ar-glasses-project">Relevance to Our AR Glasses Project</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#related-literature-reviews">Related Literature Reviews</a></li>
+  </ul>
+</nav>
+</details>
+
+
+      <div class="post-content">
+        
+        <p><em>AR Glasses · Preliminary Literature Review 03</em></p>
+<h2 id="introduction-and-research-motivation">
+  Introduction and Research Motivation
+  <a class="heading-link" href="#introduction-and-research-motivation">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>A ray diagram can show that two neighbouring pixels send light into a waveguide at slightly different angles. Can the plate carry both directions independently? For a sufficiently narrowband source, the answer depends on the optical phase accumulated as light travels between the two surfaces.</p>
+<p>In a 2026 preprint, Guohua Wei investigates this question using guided mode theory. The analysis gives waveguide thickness a role in angular resolution and identifies conditions under which the effect may become negligible. That second point matters for AR glasses because laser and LED projectors can have very different spectral widths.</p>
+<h2 id="optical-principles-and-system-architecture">
+  Optical Principles and System Architecture
+  <a class="heading-link" href="#optical-principles-and-system-architecture">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>Wei starts with an ideal, lossless slab surrounded by identical lower-index media. <a href="https://arxiv.org/pdf/2610.09527#page=2"  class="external-link" target="_blank" rel="noopener">Figure 1, page 2</a> connects the ray picture of total internal reflection to the wave picture. After a round trip across the slab, the field must reproduce its phase, including the phase shifts at both reflections. Only a discrete set of angles meets this condition at a given wavelength.</p>
+<p>To relate those internal angles to the image, the paper uses the first-order grating equation (Equation 9).</p>
+$$
+n_1 \sin\theta + \frac{\lambda_0}{\Lambda} = n_2 \sin\alpha.
+$$<p>Here, θ is the external incident angle, α is the internal angle measured from the normal, and the two refractive indices refer to the surrounding medium and the slab, respectively. The ratio of vacuum wavelength to grating period determines the shift introduced by the grating.</p>
+<p>For a slab supporting many transverse electric (TE) modes, Wei approximates the external angular separation between adjacent modes. At normal incidence from air, Equation 15 reduces to</p>
+$$
+\delta\theta \approx \frac{\lambda_0}{2t\tan\alpha},
+$$<p>where <em>t</em> is the slab thickness and the angular interval is in radians. A thinner slab gives coarser angular sampling. Within a given field, the rays closest to the critical angle are especially important because their mode spacing is largest.</p>
+<h2 id="key-results">
+  Key Results
+  <a class="heading-link" href="#key-results">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>All values below are <strong>theoretical predictions</strong>. At a wavelength of 520 nm, a thickness of 500 µm and an internal angle of 40°, the predicted spacing is about 2.13 arcminutes. For a target spacing of one arcminute, Table 1 gives a required thickness of 1,065 µm at 40° and 239 µm at 75°.</p>
+<p><a href="https://arxiv.org/pdf/2610.09527#page=4"  class="external-link" target="_blank" rel="noopener">Figure 2, page 4</a> shows how strongly this estimate depends on angle. The examples hold external incidence fixed. Reaching different internal angles under that condition requires different coupling parameters. A designer cannot freely choose the internal angle for every pixel once the grating is fixed.</p>
+<h2 id="advantages-and-limitations">
+  Advantages and Limitations
+  <a class="heading-link" href="#advantages-and-limitations">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>The model offers a quick way to identify where a narrowband display might lose angular detail. Its practical significance depends on how sharply separated the modes remain. As wavelength changes, the allowed directions shift. A source covering enough wavelengths can therefore fill the gaps between them.</p>
+<p>For the paper’s 500 µm example near 40°, the estimated spectral width needed for continuous coverage is about 0.077 nm. Wei argues that typical micro-LED spectra readily exceed this scale. Local thickness variations can also blur the mode structure, although a wedge may introduce other imaging errors. The model treats TE modes, and the author notes that the other polarisation introduces a second family of modes.</p>
+<h2 id="relevance-to-our-ar-glasses-project">
+  Relevance to Our AR Glasses Project
+  <a class="heading-link" href="#relevance-to-our-ar-glasses-project">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>We could use Zemax to map field angles to internal propagation angles, then evaluate the mode spacing separately. The first inputs to request for any candidate waveguide would be the source spectrum, grating period and substrate dispersion. Without them, assigning an angular resolution to a 0.35 mm plate from thickness alone would be misleading. A later comparison with measured image contrast would help us judge whether mode spacing limits the display in practice.</p>
+<h2 id="references">
+  References
+  <a class="heading-link" href="#references">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li>G. Wei. <a href="https://arxiv.org/abs/2610.09527"  class="external-link" target="_blank" rel="noopener">Angular resolution limit of augmented reality waveguides from guided mode theory</a>. arXiv:2610.09527, preprint, 7 October 2026. <a href="https://arxiv.org/pdf/2610.09527"  class="external-link" target="_blank" rel="noopener">Full text PDF, including Appendices A–C</a>.</li>
+</ul>
+<h2 id="related-literature-reviews">
+  Related Literature Reviews
+  <a class="heading-link" href="#related-literature-reviews">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li><a href="/myblog/posts/confocal-dual-ellipsoidal-retinal-projection/" >Two Projectors, One Pupil: How a Dual-Ellipsoidal AR Combiner Works</a></li>
+<li><a href="/myblog/posts/silicon-carbide-diffractive-waveguide/" >How a 0.35 mm Silicon Carbide Waveguide Distributes Light</a></li>
+</ul>
+
+      </div>
+
+
+      <footer>
+        
+
+
+
+
+        
+        
+        
+        
+        
+        
+        
+      </footer>
+    </article>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css"
+    integrity="sha384-vKruj+a13U8yHIkAyGgK1J3ArTLzrFGBbBc0tDp4ad/EyewESeXE/Iv67Aj8gKZ0" crossorigin="anonymous">
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.js"
+    integrity="sha384-PwRUT/YqbnEjkZO0zZxNqcxACrXe+j766U2amXcgMg5457rve2Y7I6ZJSm2A0mS4" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/auto-render.min.js"
+    integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"
+    onload="renderMathInElement(document.querySelector('.post-content') || document.body,
+      {
+        delimiters: [
+          {left: '$$', right: '$$', display:true},
+          {left: '\\(', right: '\\)', display: false},
+          {left: '\\[', right: '\\]', display: true}
+        ]
+      }
+    );"></script>
+  </section>
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2026
+     Lu 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/myblog/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js" integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+
+</html>

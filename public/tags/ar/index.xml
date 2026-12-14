@@ -10,9 +10,30 @@
 		
 		
 		
-			<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://starstartlliu-design.github.io/myblog/tags/ar/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Can an AR Waveguide Resolve Every Angle the Projector Sends?</title>
+				<link>https://starstartlliu-design.github.io/myblog/posts/angular-resolution-limit-of-ar-waveguides/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://starstartlliu-design.github.io/myblog/posts/angular-resolution-limit-of-ar-waveguides/</guid>
+				<description>&lt;p&gt;&lt;em&gt;AR Glasses · Preliminary Literature Review 03&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;introduction-and-research-motivation&#34;&gt;&#xD;&#xA;  Introduction and Research Motivation&#xD;&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#introduction-and-research-motivation&#34;&gt;&#xD;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xD;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;A ray diagram can show that two neighbouring pixels send light into a waveguide at slightly different angles. Can the plate carry both directions independently? For a sufficiently narrowband source, the answer depends on the optical phase accumulated as light travels between the two surfaces.&lt;/p&gt;&#xA;&lt;p&gt;In a 2026 preprint, Guohua Wei investigates this question using guided mode theory. The analysis gives waveguide thickness a role in angular resolution and identifies conditions under which the effect may become negligible. That second point matters for AR glasses because laser and LED projectors can have very different spectral widths.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How a 0.35 mm Silicon Carbide Waveguide Distributes Light</title>
+				<link>https://starstartlliu-design.github.io/myblog/posts/silicon-carbide-diffractive-waveguide/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://starstartlliu-design.github.io/myblog/posts/silicon-carbide-diffractive-waveguide/</guid>
+				<description>&lt;p&gt;&lt;em&gt;AR Glasses · Preliminary Literature Review 02&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;introduction-and-research-motivation&#34;&gt;&#xD;&#xA;  Introduction and Research Motivation&#xD;&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#introduction-and-research-motivation&#34;&gt;&#xD;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xD;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Making an AR waveguide thinner changes how often light meets the structures that extract it. If each encounter removes the same fraction of the remaining power, the first part of the display can appear bright while the far end receives very little light. The problem becomes more difficult in a full-colour system because a grating responds differently to red, green and blue light.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Two Projectors, One Pupil: How a Dual-Ellipsoidal AR Combiner Works</title>
+				<link>https://starstartlliu-design.github.io/myblog/posts/confocal-dual-ellipsoidal-retinal-projection/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://starstartlliu-design.github.io/myblog/posts/confocal-dual-ellipsoidal-retinal-projection/</guid>
+				<description>&lt;p&gt;&lt;em&gt;AR Glasses · Preliminary Literature Review 01&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;introduction-and-research-motivation&#34;&gt;&#xD;&#xA;  Introduction and Research Motivation&#xD;&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#introduction-and-research-motivation&#34;&gt;&#xD;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xD;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&#xD;&#xA;&lt;p&gt;Imagine looking straight ahead through a pair of AR glasses, then glancing sideways to read a label near the edge of the display. The optical system may be able to project the label at the correct angle, yet the label can disappear as the eye turns. This distinction between the angular extent of an image and the range of eye positions from which it remains visible is central to the design proposed by Lin and colleagues.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>AR Glasses — Reference Prototype Development and Validation</title>
 				<link>https://starstartlliu-design.github.io/myblog/posts/ar-glasses-reference-prototype/</link>

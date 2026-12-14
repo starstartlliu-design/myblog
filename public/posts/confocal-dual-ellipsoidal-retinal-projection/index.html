@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>
+  Two Projectors, One Pupil: How a Dual-Ellipsoidal AR Combiner Works · Lu&#39;s Blog
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Lu">
+<meta name="description" content="AR Glasses · Preliminary Literature Review 01
+
+  Introduction and Research Motivation
+  
+    
+    Link to heading
+  
+
+Imagine looking straight ahead through a pair of AR glasses, then glancing sideways to read a label near the edge of the display. The optical system may be able to project the label at the correct angle, yet the label can disappear as the eye turns. This distinction between the angular extent of an image and the range of eye positions from which it remains visible is central to the design proposed by Lin and colleagues.">
+<meta name="keywords" content="">
+
+
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Two Projectors, One Pupil: How a Dual-Ellipsoidal AR Combiner Works">
+	<meta name="twitter:description" content="AR Glasses · Preliminary Literature Review 01
+Introduction and Research MotivationLink to headingImagine looking straight ahead through a pair of AR glasses, then glancing sideways to read a label near the edge of the display. The optical system may be able to project the label at the correct angle, yet the label can disappear as the eye turns. This distinction between the angular extent of an image and the range of eye positions from which it remains visible is central to the design proposed by Lin and colleagues.">
+
+<meta property="og:url" content="https://starstartlliu-design.github.io/myblog/posts/confocal-dual-ellipsoidal-retinal-projection/">
+	<meta property="og:site_name" content="Lu&#39;s Blog">
+	<meta property="og:title" content="Two Projectors, One Pupil: How a Dual-Ellipsoidal AR Combiner Works">
+	<meta property="og:description" content="AR Glasses · Preliminary Literature Review 01
+Introduction and Research MotivationLink to headingImagine looking straight ahead through a pair of AR glasses, then glancing sideways to read a label near the edge of the display. The optical system may be able to project the label at the correct angle, yet the label can disappear as the eye turns. This distinction between the angular extent of an image and the range of eye positions from which it remains visible is central to the design proposed by Lin and colleagues.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-14T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-12-14T00:00:00+00:00">
+		<meta property="article:tag" content="AR">
+		<meta property="article:tag" content="Optics">
+
+
+
+
+<link rel="canonical" href="https://starstartlliu-design.github.io/myblog/posts/confocal-dual-ellipsoidal-retinal-projection/">
+
+
+<link rel="preload" href="/myblog/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/myblog/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/myblog/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+ 
+  
+    
+    <link rel="stylesheet" href="/myblog/css/homework.min.f5308cd878e0b0cbeab0074707035f1405774f988320f41eada412b8735bb544.css" integrity="sha256-9TCM2HjgsMvqsAdHBwNfFAV3T5iDIPQeraQSuHNbtUQ=" crossorigin="anonymous" media="screen" />
+  
+
+  
+    
+    <link rel="stylesheet" href="/myblog/css/hci-lab3.min.01a9feed87b60529f3e0b1fe61dd34a03c909d25e4f07d2aa6c06ab4cafc56fe.css" integrity="sha256-Aan&#43;7Ye2BSnz4LH&#43;Yd00oDyQnSXk8H0qpsBqtMr8Vv4=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="https://starstartlliu-design.github.io/myblog/">
+      Lu&#39;s Blog
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/posts/">Posts</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/courses/hci/">HCI</a>
+            </li>
+          
+        
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">
+            <a class="title-link" href="https://starstartlliu-design.github.io/myblog/posts/confocal-dual-ellipsoidal-retinal-projection/">
+              Two Projectors, One Pupil: How a Dual-Ellipsoidal AR Combiner Works
+            </a>
+          </h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fa-solid fa-calendar" aria-hidden="true"></i>
+              <time datetime="2026-12-14T00:00:00Z">
+                December 14, 2026
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              5-minute read
+            </span>
+          </div>
+          
+          <div class="categories">
+  <i class="fa-solid fa-folder" aria-hidden="true"></i>
+    <a href="/myblog/categories/m2-transversal-project/">M2 Transversal Project</a></div>
+
+          <div class="tags">
+  <i class="fa-solid fa-tag" aria-hidden="true"></i>
+    <span class="tag">
+      <a href="/myblog/tags/ar/">AR</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/myblog/tags/optics/">Optics</a>
+    </span></div>
+
+        </div>
+      </header>
+
+      
+<details class="entry__toc toc" >
+	<summary class="toc__title">Table of Contents</summary>
+	<nav id="TableOfContents">
+  <ul>
+    <li><a href="#introduction-and-research-motivation">Introduction and Research Motivation</a></li>
+    <li><a href="#optical-principles-and-system-architecture">Optical Principles and System Architecture</a></li>
+    <li><a href="#key-results">Key Results</a></li>
+    <li><a href="#advantages-and-limitations">Advantages and Limitations</a></li>
+    <li><a href="#relevance-to-our-ar-glasses-project">Relevance to Our AR Glasses Project</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#related-literature-reviews">Related Literature Reviews</a></li>
+  </ul>
+</nav>
+</details>
+
+
+      <div class="post-content">
+        
+        <p><em>AR Glasses · Preliminary Literature Review 01</em></p>
+<h2 id="introduction-and-research-motivation">
+  Introduction and Research Motivation
+  <a class="heading-link" href="#introduction-and-research-motivation">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>Imagine looking straight ahead through a pair of AR glasses, then glancing sideways to read a label near the edge of the display. The optical system may be able to project the label at the correct angle, yet the label can disappear as the eye turns. This distinction between the angular extent of an image and the range of eye positions from which it remains visible is central to the design proposed by Lin and colleagues.</p>
+<p>The authors address a practical constraint on wide-field retinal projection. A single projector must deliver all the image detail across the entire field while fitting into an eyeglass frame. Increasing the display area can require a larger projection lens. Lin and colleagues divide the task between two smaller projectors and use a single optical element to direct both channels into the same pupil.</p>
+<h2 id="optical-principles-and-system-architecture">
+  Optical Principles and System Architecture
+  <a class="heading-link" href="#optical-principles-and-system-architecture">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><a href="https://link.springer.com/content/pdf/10.1186/s43074-026-00282-y.pdf#page=4"  class="external-link" target="_blank" rel="noopener">Figure 1, page 4</a> is easiest to read by following one channel at a time. Light from a microdisplay passes through a projection lens group containing a doublet and an aspheric plano-convex lens. The group brings the beam to an intermediate focus, F₁. After crossing F₁, the rays diverge toward the reflective surface on the eye side of the combiner.</p>
+<p>An ideal ellipsoid redirects rays from one focus toward the other. For any reflection point P on the surface, the distances satisfy the familiar geometric relation</p>
+$$
+PF_1 + PF_2 = 2a,
+$$<p>where <em>a</em> is the semi-major axis. The second channel has its own first focus and a mirror-symmetric ellipsoidal segment. Both segments share F₂ at the intended pupil position. The authors integrate the segments into a single component. Each channel uses one reflection from its corresponding segment.</p>
+<p>If the light converges at one point, how does the eye see an extended image? The rays still arrive from different directions. In this Maxwellian-view arrangement, the eye maps those directions to different retinal locations. The focal property explains how light reaches the pupil. Image quality also depends on how accurately each display pixel maps to a viewing direction and how the two channels meet.</p>
+<p>The authors calibrate that mapping with a grid. They fit an inverse transformation and resample the colour channels before projection. A straight line crossing the boundary between the two images is a useful way to think about the correction. Even if both projectors deliver light to F₂, a small angular mismatch can leave a visible step in the line.</p>
+<p>Ambient light follows a separate path through both surfaces of the 2 mm combiner. Their similar curvatures reduce the net refractive power in the paraxial approximation. The authors also evaluate off-axis distortion because low optical power alone cannot guarantee an undistorted view of the surroundings.</p>
+<h2 id="key-results">
+  Key Results
+  <a class="heading-link" href="#key-results">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><strong>Design and optimisation.</strong> The proposed configuration accommodates two 1080 × 1440 microdisplays with a 4 µm pixel pitch. Stitching gives a nominal 2160 × 1440 image. Supplementary Tables S4 and S5 report an optimised visual scope of 135.73° and ellipsoid semi-axes of 23.04 and 17.53 mm. The authors separately estimate about 100° under current manufacturing constraints. The larger value describes the geometric optimisation and should not be quoted as a measured field available throughout the eyebox.</p>
+<p><strong>Optical simulation.</strong> Figure 2 reports a modulation transfer function above 0.22 at 125 line pairs/mm for the virtual image path. This frequency corresponds to the Nyquist frequency of a 4 µm pixel grid. Converting it to angular resolution would require the local relationship between image distance on that grid and viewing angle.</p>
+<p><strong>Experimental evidence.</strong> The authors measured 46.3% optical efficiency, defined in Equation 2 as optical power at the eye pupil divided by power at the system entrance pupil, excluding source efficiency. In <a href="https://link.springer.com/content/pdf/10.1186/s43074-026-00282-y.pdf#page=7"  class="external-link" target="_blank" rel="noopener">Figure 3, page 7</a>, a camera at the pupil position captures the overlay while focusing on real objects at 0.4, 1 and 1.6 m. The virtual content remains legible across these settings. Those distances describe the real targets. The photographs alone cannot establish how a wearer’s accommodation and vergence respond.</p>
+<h2 id="advantages-and-limitations">
+  Advantages and Limitations
+  <a class="heading-link" href="#advantages-and-limitations">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>Dividing the field between projectors reduces the aperture burden on each lens group. It also introduces a registration problem and leaves both channels dependent on a single viewpoint. The supplementary analysis reports an intrinsic eyebox of approximately <strong>3 × 3 mm</strong>. With a 3 mm pupil, the baseline model predicts almost complete image loss as horizontal eye rotation approaches 8°.</p>
+<p>The authors explore two separated viewpoints and gaze-dependent source control as possible extensions. Their predicted gains depend on changes to the baseline configuration. A second projector sharing F₂ does not, by itself, create a second viewing position.</p>
+<h2 id="relevance-to-our-ar-glasses-project">
+  Relevance to Our AR Glasses Project
+  <a class="heading-link" href="#relevance-to-our-ar-glasses-project">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p>A useful first Zemax study would trace one channel using the lens prescription in Supplementary Table S1 and the rounded geometry in Table S5. We could then mirror the channel and move a finite pupil across the nominal eye position. At each position, we would record which parts of each image remain visible and whether the boundary stays aligned.</p>
+<p>This would give us a concrete test for the first-person view. When the wearer glances toward a peripheral label, does the optical system still deliver it? Answering that question would help us evaluate the architecture before changing the frame geometry.</p>
+<h2 id="references">
+  References
+  <a class="heading-link" href="#references">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li>Z. Lin et al. <a href="https://doi.org/10.1186/s43074-026-00282-y"  class="external-link" target="_blank" rel="noopener">Scalable retinal projection augmented reality displays with confocal dual-ellipsoidal combiner</a>. <em>PhotoniX</em> 7, 65 (2026). <a href="https://link.springer.com/content/pdf/10.1186/s43074-026-00282-y.pdf"  class="external-link" target="_blank" rel="noopener">Full text PDF</a>.</li>
+<li><a href="https://static-content.springer.com/esm/art%3A10.1186%2Fs43074-026-00282-y/MediaObjects/43074_2026_282_MOESM1_ESM.docx"  class="external-link" target="_blank" rel="noopener">Official Supplementary Material 1</a>. See Tables S1, S4 and S5, Section S11 and Figure S19.</li>
+</ul>
+<h2 id="related-literature-reviews">
+  Related Literature Reviews
+  <a class="heading-link" href="#related-literature-reviews">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<ul>
+<li><a href="/myblog/posts/silicon-carbide-diffractive-waveguide/" >How a 0.35 mm Silicon Carbide Waveguide Distributes Light</a></li>
+<li><a href="/myblog/posts/angular-resolution-limit-of-ar-waveguides/" >Can an AR Waveguide Resolve Every Angle the Projector Sends?</a></li>
+</ul>
+
+      </div>
+
+
+      <footer>
+        
+
+
+
+
+        
+        
+        
+        
+        
+        
+        
+      </footer>
+    </article>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.css"
+    integrity="sha384-vKruj+a13U8yHIkAyGgK1J3ArTLzrFGBbBc0tDp4ad/EyewESeXE/Iv67Aj8gKZ0" crossorigin="anonymous">
+  
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/katex.min.js"
+    integrity="sha384-PwRUT/YqbnEjkZO0zZxNqcxACrXe+j766U2amXcgMg5457rve2Y7I6ZJSm2A0mS4" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.4/dist/contrib/auto-render.min.js"
+    integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"
+    onload="renderMathInElement(document.querySelector('.post-content') || document.body,
+      {
+        delimiters: [
+          {left: '$$', right: '$$', display:true},
+          {left: '\\(', right: '\\)', display: false},
+          {left: '\\[', right: '\\]', display: true}
+        ]
+      }
+    );"></script>
+  </section>
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2026
+     Lu 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/myblog/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js" integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+
+</html>
