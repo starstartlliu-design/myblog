@@ -10,15 +10,15 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 00:01:00 +0100</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 00:47:32 +0100</lastBuildDate>
 		
 			<atom:link href="https://starstartlliu-design.github.io/myblog/tags/metashape/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>ACV Final Project — Photogrammetric 3D Reconstruction</title>
 				<link>https://starstartlliu-design.github.io/myblog/posts/acv-final-project/</link>
-				<pubDate>Sat, 19 Dec 2026 00:01:00 +0100</pubDate>
+				<pubDate>Sat, 19 Dec 2026 00:43:28 +0100</pubDate>
 				<guid>https://starstartlliu-design.github.io/myblog/posts/acv-final-project/</guid>
-				<description>&lt;p&gt;Could the spots on a small plastic figurine provide enough landmarks to reconstruct it from handheld photographs? For my Advanced Computer Vision final project, I recovered two textured views of the toy and tested how well they agreed where the surfaces overlapped.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://github.com/starstartlliu-design/myblog/releases/download/acv-final-2026/Lu_LIU.zip&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Download the complete project — Lu_LIU.zip (51.07 MB)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;The archive includes the five-page report, masked input photographs, both textured OBJ models and additional views. Extract it before opening each OBJ so the viewer can find its material and texture.&lt;/p&gt;</description>
+				<description>&lt;p&gt;&lt;strong&gt;Project date&lt;/strong&gt; — 2026-12-18&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Course submission date&lt;/strong&gt; — 2026-12-18&lt;/p&gt;&#xA;&lt;p&gt;Could the spots on a small plastic figurine provide enough landmarks to reconstruct it from handheld photographs? For my Advanced Computer Vision final project, I recovered two textured views of the toy and tested how well they agreed where the surfaces overlapped.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://github.com/starstartlliu-design/myblog/releases/download/acv-final-2026/Lu_LIU.zip&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Download the complete project — Lu_LIU.zip (51.07 MB)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;The archive includes the five-page report, masked input photographs, both textured OBJ models and additional views. Extract it before opening each OBJ so the viewer can find its material and texture.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

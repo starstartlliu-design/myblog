@@ -1,6 +1,8 @@
 ---
 title: "ACV Final Project — Photogrammetric 3D Reconstruction"
-date: 2026-12-19T00:01:00+01:00
+date: 2026-12-19T00:43:28+01:00
+publishDate: 2026-12-19T00:43:28+01:00
+lastmod: 2026-12-19T00:47:32+01:00
 draft: false
 tags: [ACV, Photogrammetry, Metashape]
 slug: "acv-final-project"
@@ -8,6 +10,10 @@ categories: ["Advanced Computer Vision"]
 toc: true
 description: "Reconstructing a spotted plastic figurine from handheld photographs and testing whether its two sides could be joined reliably."
 ---
+
+**Project date** — 2026-12-18
+
+**Course submission date** — 2026-12-18
 
 Could the spots on a small plastic figurine provide enough landmarks to reconstruct it from handheld photographs? For my Advanced Computer Vision final project, I recovered two textured views of the toy and tested how well they agreed where the surfaces overlapped.
 
