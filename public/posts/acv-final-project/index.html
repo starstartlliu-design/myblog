@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>
+  ACV Final Project — Photogrammetric 3D Reconstruction · Lu&#39;s Blog
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Lu">
+<meta name="description" content="Reconstructing a spotted plastic figurine from handheld photographs and testing whether its two sides could be joined reliably.">
+<meta name="keywords" content="">
+
+
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="ACV Final Project — Photogrammetric 3D Reconstruction">
+	<meta name="twitter:description" content="Reconstructing a spotted plastic figurine from handheld photographs and testing whether its two sides could be joined reliably.">
+
+<meta property="og:url" content="https://starstartlliu-design.github.io/myblog/posts/acv-final-project/">
+	<meta property="og:site_name" content="Lu&#39;s Blog">
+	<meta property="og:title" content="ACV Final Project — Photogrammetric 3D Reconstruction">
+	<meta property="og:description" content="Reconstructing a spotted plastic figurine from handheld photographs and testing whether its two sides could be joined reliably.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-19T00:01:00+01:00">
+		<meta property="article:modified_time" content="2026-12-19T00:01:00+01:00">
+		<meta property="article:tag" content="ACV">
+		<meta property="article:tag" content="Photogrammetry">
+		<meta property="article:tag" content="Metashape">
+
+
+
+
+<link rel="canonical" href="https://starstartlliu-design.github.io/myblog/posts/acv-final-project/">
+
+
+<link rel="preload" href="/myblog/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/myblog/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/myblog/css/coder.min.5e94c1acf7aa2066035cf2764ae3e4fe39db101d68b870f919966100d51fb861.css" integrity="sha256-XpTBrPeqIGYDXPJ2SuPk/jnbEB1ouHD5GZZhANUfuGE=" crossorigin="anonymous" media="screen" />
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/myblog/css/coder-dark.min.ad48f476275974885bdc03d5251e3cdbe1678c54a63ff772376b0ed2adc468dd.css" integrity="sha256-rUj0didZdIhb3APVJR482&#43;FnjFSmP/dyN2sO0q3EaN0=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+ 
+  
+    
+    <link rel="stylesheet" href="/myblog/css/homework.min.f5308cd878e0b0cbeab0074707035f1405774f988320f41eada412b8735bb544.css" integrity="sha256-9TCM2HjgsMvqsAdHBwNfFAV3T5iDIPQeraQSuHNbtUQ=" crossorigin="anonymous" media="screen" />
+  
+
+  
+    
+    <link rel="stylesheet" href="/myblog/css/hci-lab3.min.01a9feed87b60529f3e0b1fe61dd34a03c909d25e4f07d2aa6c06ab4cafc56fe.css" integrity="sha256-Aan&#43;7Ye2BSnz4LH&#43;Yd00oDyQnSXk8H0qpsBqtMr8Vv4=" crossorigin="anonymous" media="screen" />
+  
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="https://starstartlliu-design.github.io/myblog/">
+      Lu&#39;s Blog
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/posts/">Posts</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/myblog/courses/hci/">HCI</a>
+            </li>
+          
+        
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">
+            <a class="title-link" href="https://starstartlliu-design.github.io/myblog/posts/acv-final-project/">
+              ACV Final Project — Photogrammetric 3D Reconstruction
+            </a>
+          </h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fa-solid fa-calendar" aria-hidden="true"></i>
+              <time datetime="2026-12-19T00:01:00&#43;01:00">
+                December 19, 2026
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              2-minute read
+            </span>
+          </div>
+          
+          <div class="categories">
+  <i class="fa-solid fa-folder" aria-hidden="true"></i>
+    <a href="/myblog/categories/advanced-computer-vision/">Advanced Computer Vision</a></div>
+
+          <div class="tags">
+  <i class="fa-solid fa-tag" aria-hidden="true"></i>
+    <span class="tag">
+      <a href="/myblog/tags/acv/">ACV</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/myblog/tags/photogrammetry/">Photogrammetry</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/myblog/tags/metashape/">Metashape</a>
+    </span></div>
+
+        </div>
+      </header>
+
+      
+<details class="entry__toc toc" >
+	<summary class="toc__title">Table of Contents</summary>
+	<nav id="TableOfContents">
+  <ul>
+    <li><a href="#from-photographs-to-surfaces">From photographs to surfaces</a></li>
+    <li><a href="#what-the-two-models-reveal">What the two models reveal</a></li>
+  </ul>
+</nav>
+</details>
+
+
+      <div class="post-content">
+        
+        <p>Could the spots on a small plastic figurine provide enough landmarks to reconstruct it from handheld photographs? For my Advanced Computer Vision final project, I recovered two textured views of the toy and tested how well they agreed where the surfaces overlapped.</p>
+<p><strong><a href="https://github.com/starstartlliu-design/myblog/releases/download/acv-final-2026/Lu_LIU.zip"  class="external-link" target="_blank" rel="noopener">Download the complete project — Lu_LIU.zip (51.07 MB)</a></strong></p>
+<p>The archive includes the five-page report, masked input photographs, both textured OBJ models and additional views. Extract it before opening each OBJ so the viewer can find its material and texture.</p>
+<h2 id="from-photographs-to-surfaces">
+  From photographs to surfaces
+  <a class="heading-link" href="#from-photographs-to-surfaces">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><img src="/myblog/images/acv-final/Profile.png" alt="Left and right profiles of the yellow spotted figurine"></p>
+<p><em>The left flank (A) and right flank (B), shown in separate local coordinate systems.</em></p>
+<p>Of 93 photographs, 79 showed the figurine standing. I masked the background to keep the wood grain and fabric patterns from dominating the matches. I used OpenCV and SIFT to check which views shared features, then ran camera alignment and multi-view stereo in Agisoft Metashape.</p>
+<p>The two groups retained 65 cameras in total. Relaxing the depth-map overlap threshold for four more views improved the back and tail on the left. On the right, extra views introduced fragments between the legs, so I kept the original reconstruction there.</p>
+<h2 id="what-the-two-models-reveal">
+  What the two models reveal
+  <a class="heading-link" href="#what-the-two-models-reveal">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><img src="/myblog/images/acv-final/Elevated.png" alt="Elevated views showing the back, ears and incomplete limb surfaces"></p>
+<p><em>Elevated views show the spotted back and gaps near the head and limbs.</em></p>
+<p>Together the two meshes contain <strong>94,838 triangles</strong>, each model with a 4096 × 4096 texture. The spots helped recover the torso, but the seven candidate landmarks shared across the two sides clustered near the shoulder. Leaving out one landmark at a time changed the alignment substantially at the far end of the body. I kept the meshes separate because the apparent fit at the shoulder gave little confidence in the tail position.</p>
+<p>A separate photograph of euro coins gave a local scale of 0.08237 mm per pixel on the coin plane. The figurine sat above that plane, so the estimate could not establish reliable physical dimensions for either mesh. Both OBJ files use arbitrary local units.</p>
+
+      </div>
+
+
+      <footer>
+        
+
+
+
+
+        
+        
+        
+        
+        
+        
+        
+      </footer>
+    </article>
+
+    
+  </section>
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2026
+     Lu 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/myblog/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js" integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+
+</html>
