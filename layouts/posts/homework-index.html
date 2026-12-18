@@ -14,7 +14,7 @@
         {{/* Include immediate child sections as homework entries, without listing their lectures. */}}
         {{ range (.Paginate .Pages.ByDate.Reverse).Pages }}
           <li>
-            <span class="date">{{ .Date | time.Format (.Site.Params.dateFormat | default "January 2, 2006" ) }}</span>
+            {{ if eq .Layout "acv-download" }}<span class="date" style="flex: 0 0 auto; width: auto">Project date <time datetime="{{ .Params.projectdate }}">{{ .Params.projectdate }}</time></span>{{ else }}<span class="date">{{ .Date | time.Format (.Site.Params.dateFormat | default "January 2, 2006" ) }}</span>{{ end }}
             <a class="title" href="{{ .Params.externalLink | default .RelPermalink }}">{{ .Title }}</a>
           </li>
         {{ end }}
