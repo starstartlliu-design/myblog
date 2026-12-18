@@ -2,9 +2,7 @@
 title: "ACV Final Project — Submission Files"
 date: 2026-12-19T00:43:28+01:00
 publishDate: 2026-12-19T00:43:28+01:00
-lastmod: 2026-12-19T00:53:10+01:00
-projectDate: "2026-12-18"
-layout: "acv-download"
+lastmod: 2026-12-19T00:58:19+01:00
 draft: false
 tags: [ACV, Photogrammetry, Metashape]
 slug: "acv-final-project"
