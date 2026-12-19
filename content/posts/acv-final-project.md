@@ -2,21 +2,15 @@
 title: "ACV Final Project — Submission Files"
 date: 2026-12-19T00:43:28+01:00
 publishDate: 2026-12-19T00:43:28+01:00
-lastmod: 2026-12-19T00:58:19+01:00
+lastmod: 2026-12-19T01:00:05+01:00
 draft: false
 tags: [ACV, Photogrammetry, Metashape]
 slug: "acv-final-project"
 categories: ["Advanced Computer Vision"]
 toc: false
-description: "Download the Advanced Computer Vision project report, masked photographs and two textured 3D models."
+description: "Download the complete ACV final project, including the official report, input images and reconstruction results:"
 ---
 
-For my Advanced Computer Vision final project, I used Agisoft Metashape to reconstruct the left and right sides of a spotted figurine from handheld photographs.
+Download the complete ACV final project, including the official report, input images and reconstruction results:
 
-**[Download the complete submission — Lu_LIU.zip (51.07 MB)](https://github.com/starstartlliu-design/myblog/releases/download/acv-final-2026/Lu_LIU.zip)**
-
-The ZIP includes the **full project report (Report.pdf)**, masked photographs, two separate OBJ models with their materials and textures, and additional previews.
-
-![Left and right profiles of the yellow spotted figurine](/myblog/images/acv-final/Profile.png)
-
-![Elevated views of both textured models](/myblog/images/acv-final/Elevated.png)
+[Download Lu_LIU.zip (51.07 MB)](https://github.com/starstartlliu-design/myblog/releases/download/acv-final-2026/Lu_LIU.zip)

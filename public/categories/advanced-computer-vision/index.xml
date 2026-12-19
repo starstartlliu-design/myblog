@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 00:58:19 +0100</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 01:00:05 +0100</lastBuildDate>
 		
 			<atom:link href="https://starstartlliu-design.github.io/myblog/categories/advanced-computer-vision/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -18,7 +18,7 @@
 				<link>https://starstartlliu-design.github.io/myblog/posts/acv-final-project/</link>
 				<pubDate>Sat, 19 Dec 2026 00:43:28 +0100</pubDate>
 				<guid>https://starstartlliu-design.github.io/myblog/posts/acv-final-project/</guid>
-				<description>&lt;p&gt;For my Advanced Computer Vision final project, I used Agisoft Metashape to reconstruct the left and right sides of a spotted figurine from handheld photographs.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;https://github.com/starstartlliu-design/myblog/releases/download/acv-final-2026/Lu_LIU.zip&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Download the complete submission — Lu_LIU.zip (51.07 MB)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;The ZIP includes the &lt;strong&gt;full project report (Report.pdf)&lt;/strong&gt;, masked photographs, two separate OBJ models with their materials and textures, and additional previews.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://starstartlliu-design.github.io/myblog/images/acv-final/Profile.png&#34; alt=&#34;Left and right profiles of the yellow spotted figurine&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://starstartlliu-design.github.io/myblog/images/acv-final/Elevated.png&#34; alt=&#34;Elevated views of both textured models&#34;&gt;&lt;/p&gt;</description>
+				<description>&lt;p&gt;Download the complete ACV final project, including the official report, input images and reconstruction results:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/starstartlliu-design/myblog/releases/download/acv-final-2026/Lu_LIU.zip&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Download Lu_LIU.zip (51.07 MB)&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
